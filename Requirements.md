@@ -19,3 +19,4 @@ We are going to rebuild community portal for developers - vyvojari.sk
  - Survey/Voting feature 
  - Ability to choose between List View and TreeView
  - Jobs Section
+ - Learning resources section - link to various site with tutorials, documentation, blogs
